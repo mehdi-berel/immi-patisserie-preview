@@ -5,4 +5,4 @@
 :HL["/immi-patisserie-preview/assets/logo-mark-beige.svg","image"]
 :HL["/immi-patisserie-preview/assets/logo-mark.svg","image",{"fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"XYsoXe15OeZQ7I90CplwC","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ikjCKhdsuWzpiTJz6CBeQ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
