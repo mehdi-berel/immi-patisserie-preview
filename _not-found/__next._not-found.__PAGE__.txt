@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/immi-patisserie-preview/_next/static/chunks/2fnrccy-qew5t.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"wrap narrow","style":{"paddingTop":"10rem","textAlign":"center"},"children":[["$","div",null,{"className":"nf-code","aria-hidden":"true","children":"404"}],["$","span",null,{"className":"label","children":"Page introuvable"}],["$","h1",null,{"className":"display","style":{"marginTop":"1rem"},"children":["Cette page n’",["$","em",null,{"children":"existe pas"}]]}],["$","p",null,{"className":"lead","style":{"margin":"1.4rem auto 0","maxWidth":"34ch"},"children":"Le goût que vous cherchez n’est pas encore à la carte."}],["$","p",null,{"className":"nf-links","children":[["$","$La",null,{"className":"btn","href":"/","children":"Retour à l’accueil"}],["$","$La",null,{"className":"btn ghost","href":"/carte","children":"Voir la carte"}]]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FAF6F0"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IMIM Pâtisserie — La pâtisserie comme un art"}],["$","meta","1",{"name":"description","content":"IMIM Pâtisserie — trompe-l'œil, cookies, cinnamon rolls, flans et créations sur mesure faits main à Amiens. Ouverture le 12 décembre 2026."}],["$","link","2",{"rel":"manifest","href":"/immi-patisserie-preview/manifest.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://mehdi-berel.github.io/immi-patisserie-preview/"}],["$","meta","4",{"property":"og:title","content":"IMIM Pâtisserie — La pâtisserie comme un art"}],["$","meta","5",{"property":"og:description","content":"IMIM Pâtisserie — trompe-l'œil, cookies, cinnamon rolls, flans et créations sur mesure faits main à Amiens. Ouverture le 12 décembre 2026."}],["$","meta","6",{"property":"og:url","content":"https://mehdi-berel.github.io/immi-patisserie-preview/"}],["$","meta","7",{"property":"og:site_name","content":"IMIM Pâtisserie"}],["$","meta","8",{"property":"og:locale","content":"fr_FR"}],["$","meta","9",{"property":"og:image","content":"https://mehdi-berel.github.io/immi-patisserie-preview/assets/og.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"IMIM Pâtisserie — cabosse de cacao"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"IMIM Pâtisserie — La pâtisserie comme un art"}],["$","meta","16",{"name":"twitter:description","content":"IMIM Pâtisserie — trompe-l'œil, cookies, cinnamon rolls, flans et créations sur mesure faits main à Amiens. Ouverture le 12 décembre 2026."}],["$","meta","17",{"name":"twitter:image","content":"https://mehdi-berel.github.io/immi-patisserie-preview/assets/og.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"IMIM Pâtisserie — cabosse de cacao"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/immi-patisserie-preview/favicon.ico?favicon.1dm_ihhrw9mzg.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","22",{"rel":"icon","href":"/immi-patisserie-preview/icon.png?icon.2u2lw5yp377d-.png","sizes":"512x512","type":"image/png"}],["$","link","23",{"rel":"icon","href":"/immi-patisserie-preview/icon.svg?icon.3fn6s4ygv9m1x.svg","sizes":"any","type":"image/svg+xml"}],["$","link","24",{"rel":"apple-touch-icon","href":"/immi-patisserie-preview/apple-icon.png?apple-icon.3lhz2kfx8isxh.png","sizes":"180x180","type":"image/png"}],["$","$L13","25",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"a":"$@15","u":"$@16","b":"XYsoXe15OeZQ7I90CplwC"}
+d:null
+16:true
+8:300
+8:C
+15:0
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"

@@ -1,0 +1,5 @@
+:HL["/immi-patisserie-preview/_next/static/chunks/0t4jz_nu8kh_0.css","style"]
+:HL["/immi-patisserie-preview/assets/logo-mark-beige.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"XYsoXe15OeZQ7I90CplwC","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

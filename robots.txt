@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /qr/
+
+Sitemap: https://mehdi-berel.github.io/immi-patisserie-preview/sitemap.xml
